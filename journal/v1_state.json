@@ -12,7 +12,7 @@
   ],
   "cooldown": {
    "ONDO": {
-    "bars": 10,
+    "bars": 9,
     "exp": true
    }
   },
@@ -52,18 +52,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 34,
+    "bars": 35,
     "tp1_done": false,
     "best_close": 62.128,
     "realized": 0.0955765289435015,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.7491433975004176,
+    "hold_conf": 0.752399518234973,
     "peak_r": 0.3808822081581418,
     "mae_r": -0.3003459065921101,
     "bars_to_peak": 27,
-    "stall_count": 7,
+    "stall_count": 8,
     "trail_tightened": false,
     "be_level": 0.0
    },
@@ -102,18 +102,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 34,
+    "bars": 35,
     "tp1_done": false,
     "best_close": 0.05625,
     "realized": 0.30995033841959757,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.7573503610684953,
+    "hold_conf": 0.7510041020546647,
     "peak_r": 0.15112955893470265,
     "mae_r": -0.4681292083021276,
     "bars_to_peak": 23,
-    "stall_count": 11,
+    "stall_count": 12,
     "trail_tightened": false,
     "be_level": 0.0
    },
@@ -152,18 +152,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 26,
+    "bars": 27,
     "tp1_done": false,
     "best_close": 0.1444,
     "realized": -0.8180557674498335,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.81309892019342,
+    "hold_conf": 0.8111313449459598,
     "peak_r": 1.0091655009383051,
     "mae_r": -0.2595107472181396,
     "bars_to_peak": 21,
-    "stall_count": 5,
+    "stall_count": 6,
     "trail_tightened": false,
     "be_level": 0.1493961486337839
    },
@@ -202,18 +202,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 19,
+    "bars": 20,
     "tp1_done": false,
     "best_close": 70.23,
     "realized": 0.7617518500901569,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8014859846126018,
+    "hold_conf": 0.7924204647208247,
     "peak_r": 0.6249475414612697,
     "mae_r": -0.16172323587274887,
     "bars_to_peak": 19,
-    "stall_count": 0,
+    "stall_count": 1,
     "trail_tightened": false,
     "be_level": 0.0
    },
@@ -252,18 +252,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 14,
+    "bars": 15,
     "tp1_done": false,
     "best_close": 0.9343,
     "realized": 0.19311639327747707,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.7754626607980976,
+    "hold_conf": 0.7743951298058153,
     "peak_r": 0.10769451707699718,
     "mae_r": -0.148643013487243,
     "bars_to_peak": 3,
-    "stall_count": 11,
+    "stall_count": 12,
     "trail_tightened": false,
     "be_level": 0.0
    },
@@ -302,18 +302,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 11,
+    "bars": 12,
     "tp1_done": false,
     "best_close": 0.6528,
     "realized": 0.38107654643831607,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8281173372534398,
+    "hold_conf": 0.8306561360335156,
     "peak_r": 0.1812199634661763,
     "mae_r": -0.14826561269689043,
     "bars_to_peak": 8,
-    "stall_count": 3,
+    "stall_count": 4,
     "trail_tightened": false,
     "be_level": 0.0
    }
@@ -554,9 +554,9 @@
   "ONDO|2026-11-27 23:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2026-11-29 01:00:00+00:00",
- "last_bar": "2026-11-29 00:00:00+00:00",
- "equity": 23618.919139750982,
+ "anchor": "2026-11-29 02:00:00+00:00",
+ "last_bar": "2026-11-29 01:00:00+00:00",
+ "equity": 23618.942249794778,
  "carry": {
   "cash": 23431.169169185112,
   "peak": 28701.98386769757,
@@ -572,7 +572,7 @@
     "setup": "PBK_S",
     "regime": "TREND_DOWN",
     "entry": 1722.7653779999998,
-    "sl": 1742.949042578751,
+    "sl": 1739.686253823126,
     "sl0": 1763.3211975890495,
     "tp1": 0.0,
     "notional": 3981.318333079119,
@@ -600,7 +600,7 @@
      ]
     ],
     "adds": 0,
-    "bars": 37,
+    "bars": 38,
     "tp1_done": false,
     "best_close": 1640.57,
     "realized": 0.24575669101831354,
@@ -611,7 +611,7 @@
     "peak_r": 2.0267221531430533,
     "mae_r": -0.03783974816808993,
     "bars_to_peak": 26,
-    "stall_count": 11,
+    "stall_count": 12,
     "trail_tightened": false,
     "be_level": 1743.0432877945245
    }
@@ -691,5 +691,5 @@
   "DOGE|2026-11-23 18:00:00+00:00",
   "SUI|2026-11-26 15:00:00+00:00"
  ],
- "last_run": "2026-11-29 01:03:37.872952+00:00"
+ "last_run": "2026-11-29 02:03:40.393942+00:00"
 }
