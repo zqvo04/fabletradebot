@@ -24,11 +24,11 @@
   ],
   "cooldown": {
    "XRP": {
-    "bars": 4,
+    "bars": 3,
     "exp": true
    },
    "ADA": {
-    "bars": 10,
+    "bars": 9,
     "exp": true
    }
   },
@@ -68,18 +68,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 53,
+    "bars": 54,
     "tp1_done": false,
     "best_close": 0.639,
     "realized": 1.1494020670021536,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8393708431322985,
+    "hold_conf": 0.847465724866812,
     "peak_r": 0.6808794086365426,
     "mae_r": -0.2532665105950071,
     "bars_to_peak": 21,
-    "stall_count": 32,
+    "stall_count": 33,
     "trail_tightened": true,
     "be_level": 0.0
    },
@@ -90,7 +90,7 @@
     "setup": "PBK_S",
     "regime": "TREND_DOWN",
     "entry": 0.27923235999999996,
-    "sl": 0.28714512925837027,
+    "sl": 0.2831887446291851,
     "sl0": 0.28714512925837027,
     "tp1": 0.0,
     "notional": 2823.1063071085664,
@@ -118,20 +118,20 @@
      ]
     ],
     "adds": 0,
-    "bars": 22,
+    "bars": 23,
     "tp1_done": false,
-    "best_close": 0.2728,
+    "best_close": 0.2707,
     "realized": 0.3057371516247761,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.851554303409636,
-    "peak_r": 0.812908830014937,
+    "hold_conf": 0.873377805465132,
+    "peak_r": 1.0783026423997177,
     "mae_r": 0.0,
-    "bars_to_peak": 17,
-    "stall_count": 5,
+    "bars_to_peak": 23,
+    "stall_count": 0,
     "trail_tightened": false,
-    "be_level": 0.0
+    "be_level": 0.2831887446291851
    },
    "BTC": {
     "sym": "BTC",
@@ -168,17 +168,17 @@
      ]
     ],
     "adds": 0,
-    "bars": 21,
+    "bars": 22,
     "tp1_done": false,
-    "best_close": 58248.8,
+    "best_close": 58064.5,
     "realized": 0.3735469966395822,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.829627814204609,
-    "peak_r": 0.6708664002314298,
+    "hold_conf": 0.8621789973765974,
+    "peak_r": 0.7723273041494604,
     "mae_r": -0.516550982626931,
-    "bars_to_peak": 21,
+    "bars_to_peak": 22,
     "stall_count": 0,
     "trail_tightened": false,
     "be_level": 0.0
@@ -218,17 +218,17 @@
      ]
     ],
     "adds": 0,
-    "bars": 10,
+    "bars": 11,
     "tp1_done": false,
-    "best_close": 1627.96,
+    "best_close": 1622.24,
     "realized": 0.06488447999897184,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8360113480490311,
-    "peak_r": 0.6712839512894535,
+    "hold_conf": 0.8551462038791436,
+    "peak_r": 0.8024743360259559,
     "mae_r": -0.17411422727478404,
-    "bars_to_peak": 10,
+    "bars_to_peak": 11,
     "stall_count": 0,
     "trail_tightened": false,
     "be_level": 0.0
@@ -268,17 +268,17 @@
      ]
     ],
     "adds": 0,
-    "bars": 7,
+    "bars": 8,
     "tp1_done": false,
-    "best_close": 70.4,
+    "best_close": 70.29,
     "realized": 0.18209658272410675,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.7684642297995189,
-    "peak_r": 0.3116659040424496,
+    "hold_conf": 0.7878631294234018,
+    "peak_r": 0.37381737654587444,
     "mae_r": -0.2533474823523247,
-    "bars_to_peak": 7,
+    "bars_to_peak": 8,
     "stall_count": 0,
     "trail_tightened": false,
     "be_level": 0.0
@@ -523,9 +523,9 @@
   "ADA|2026-11-27 23:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2026-11-30 19:00:00+00:00",
- "last_bar": "2026-11-30 18:00:00+00:00",
- "equity": 23590.689032719554,
+ "anchor": "2026-11-30 20:00:00+00:00",
+ "last_bar": "2026-11-30 19:00:00+00:00",
+ "equity": 23596.54646138848,
  "carry": {
   "cash": 23561.101744612028,
   "peak": 28701.98386769757,
@@ -534,7 +534,7 @@
   "loss_log": [],
   "cooldown": {
    "ETH": {
-    "bars": 4,
+    "bars": 3,
     "exp": true
    }
   },
@@ -574,17 +574,17 @@
      ]
     ],
     "adds": 0,
-    "bars": 7,
+    "bars": 8,
     "tp1_done": false,
-    "best_close": 70.4,
+    "best_close": 70.29,
     "realized": 0.21451980564544199,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.7684642297995189,
-    "peak_r": 0.3116659040424496,
+    "hold_conf": 0.7878631294234018,
+    "peak_r": 0.37381737654587444,
     "mae_r": -0.2533474823523247,
-    "bars_to_peak": 7,
+    "bars_to_peak": 8,
     "stall_count": 0,
     "trail_tightened": false,
     "be_level": 0.0
@@ -666,5 +666,5 @@
   "SUI|2026-11-26 15:00:00+00:00",
   "ETH|2026-11-27 12:00:00+00:00"
  ],
- "last_run": "2026-11-30 19:03:46.489539+00:00"
+ "last_run": "2026-11-30 20:03:41.342296+00:00"
 }
