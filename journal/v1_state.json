@@ -40,19 +40,19 @@
   ],
   "cooldown": {
    "SUI": {
-    "bars": 2,
+    "bars": 1,
     "exp": true
    },
    "SOL": {
-    "bars": 3,
+    "bars": 2,
     "exp": true
    },
    "ONDO": {
-    "bars": 6,
+    "bars": 5,
     "exp": true
    },
    "ETH": {
-    "bars": 6,
+    "bars": 5,
     "exp": true
    }
   },
@@ -92,18 +92,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 34,
+    "bars": 35,
     "tp1_done": false,
     "best_close": 58064.5,
-    "realized": 0.33648084579869286,
+    "realized": 0.5105188531036682,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.6682117796279914,
+    "hold_conf": 0.6568137181573674,
     "peak_r": 0.7723273041494604,
-    "mae_r": -0.6654116902744358,
+    "mae_r": -0.7769471169363593,
     "bars_to_peak": 22,
-    "stall_count": 12,
+    "stall_count": 13,
     "trail_tightened": false,
     "be_level": 0.0
    }
@@ -343,8 +343,8 @@
   "ETH|2026-11-30 09:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2026-12-01 08:00:00+00:00",
- "last_bar": "2026-12-01 07:00:00+00:00",
+ "anchor": "2026-12-01 09:00:00+00:00",
+ "last_bar": "2026-12-01 08:00:00+00:00",
  "equity": 23461.744781713456,
  "carry": {
   "cash": 23461.744781713456,
@@ -359,7 +359,7 @@
   ],
   "cooldown": {
    "SOL": {
-    "bars": 3,
+    "bars": 2,
     "exp": true
    }
   },
@@ -439,5 +439,5 @@
   "ETH|2026-11-27 12:00:00+00:00",
   "SOL|2026-11-30 12:00:00+00:00"
  ],
- "last_run": "2026-12-01 08:03:42.172071+00:00"
+ "last_run": "2026-12-01 09:03:44.587943+00:00"
 }
