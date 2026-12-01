@@ -28,7 +28,7 @@
   ],
   "cooldown": {
    "BTC": {
-    "bars": 5,
+    "bars": 4,
     "exp": true
    }
   },
@@ -68,18 +68,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 2,
+    "bars": 3,
     "tp1_done": false,
     "best_close": 0.6760940999999999,
-    "realized": 0.0,
+    "realized": 0.1988657978193,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.6027349518383539,
+    "hold_conf": 0.6055989307189116,
     "peak_r": 0.0,
     "mae_r": -0.24847689473935053,
     "bars_to_peak": 0,
-    "stall_count": 2,
+    "stall_count": 3,
     "trail_tightened": false,
     "be_level": 0.0
    },
@@ -118,23 +118,44 @@
      ]
     ],
     "adds": 0,
-    "bars": 2,
+    "bars": 3,
     "tp1_done": false,
     "best_close": 0.9508195200000001,
-    "realized": 0.0,
+    "realized": 0.43379574473562343,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.6421951639274899,
+    "hold_conf": 0.6601634218459593,
     "peak_r": 0.0,
     "mae_r": -0.31254734114901284,
     "bars_to_peak": 0,
-    "stall_count": 2,
+    "stall_count": 3,
     "trail_tightened": false,
     "be_level": 0.0
    }
   },
-  "pendings": []
+  "pendings": [
+   {
+    "sym": "ETH",
+    "direction": -1,
+    "conf": 0.7798099773861074,
+    "sl": 1737.5617327787654,
+    "setup": "PBK_S",
+    "regime": "TREND_DOWN",
+    "decided_ts": "2026-12-01 16:00:00+00:00",
+    "meta": {
+     "c_base": 0.5996545043383771,
+     "c_fit": 1.0,
+     "c_align": 1.0,
+     "c_fund": 0.0,
+     "c_base_pct": 0.7375,
+     "hold_entry": 0.6615,
+     "atr_entry": 18.619554631275374,
+     "bias4h_entry": 1
+    },
+    "hold_dec": 0.6614872129584503
+   }
+  ]
  },
  "shadow_pages": {
   "SUI|2026-12-01 14:00:00+00:00": "4298b798-76e3-81c2-803f-c7a89cc8b026",
@@ -372,9 +393,9 @@
   "BTC|2026-11-29 22:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2026-12-01 16:00:00+00:00",
- "last_bar": "2026-12-01 15:00:00+00:00",
- "equity": 23430.97144194233,
+ "anchor": "2026-12-01 17:00:00+00:00",
+ "last_bar": "2026-12-01 16:00:00+00:00",
+ "equity": 23456.03060004741,
  "carry": {
   "cash": 23461.744781713456,
   "peak": 28701.98386769757,
@@ -423,23 +444,44 @@
      ]
     ],
     "adds": 0,
-    "bars": 2,
+    "bars": 3,
     "tp1_done": false,
     "best_close": 60617.47408,
-    "realized": 0.0,
+    "realized": 0.3792290745919401,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.6308847955170115,
+    "hold_conf": 0.6483260418390046,
     "peak_r": 0.0,
     "mae_r": -0.3861110687411762,
     "bars_to_peak": 0,
-    "stall_count": 2,
+    "stall_count": 3,
     "trail_tightened": false,
     "be_level": 0.0
    }
   },
-  "pendings": []
+  "pendings": [
+   {
+    "sym": "ETH",
+    "direction": -1,
+    "conf": 0.7798099773861074,
+    "sl": 1737.5617327787654,
+    "setup": "PBK_S",
+    "regime": "TREND_DOWN",
+    "decided_ts": "2026-12-01 16:00:00+00:00",
+    "meta": {
+     "c_base": 0.5996545043383771,
+     "c_fit": 1.0,
+     "c_align": 1.0,
+     "c_fund": 0.0,
+     "c_base_pct": 0.7375,
+     "hold_entry": 0.6615,
+     "atr_entry": 18.619554631275374,
+     "bias4h_entry": 1
+    },
+    "hold_dec": 0.6614872129584503
+   }
+  ]
  },
  "pages": {
   "BTC|2026-12-01 14:00:00+00:00": "4298b798-76e3-81a2-8542-cbf1b066b24c"
@@ -516,5 +558,5 @@
   "ETH|2026-11-27 12:00:00+00:00",
   "SOL|2026-11-30 12:00:00+00:00"
  ],
- "last_run": "2026-12-01 16:03:46.718300+00:00"
+ "last_run": "2026-12-01 17:03:46.901028+00:00"
 }
