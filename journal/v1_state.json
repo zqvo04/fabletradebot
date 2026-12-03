@@ -16,11 +16,19 @@
    [
     "2026-12-03 14:00:00+00:00",
     83.2340120026344
+   ],
+   [
+    "2026-12-03 21:00:00+00:00",
+    43.83169390297244
    ]
   ],
   "cooldown": {
    "ADA": {
-    "bars": 5,
+    "bars": 4,
+    "exp": true
+   },
+   "HYPE": {
+    "bars": 11,
     "exp": true
    }
   },
@@ -60,18 +68,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 55,
+    "bars": 56,
     "tp1_done": false,
     "best_close": 0.601,
     "realized": 0.7220312446947001,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8353392020417588,
+    "hold_conf": 0.8011749697037354,
     "peak_r": 5.174616262582431,
     "mae_r": -0.4827655444838796,
     "bars_to_peak": 47,
-    "stall_count": 8,
+    "stall_count": 9,
     "trail_tightened": false,
     "be_level": 0.683350106647585
    },
@@ -110,18 +118,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 52,
+    "bars": 53,
     "tp1_done": false,
     "best_close": 1509.21,
     "realized": 0.3020772986417898,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8416673481023139,
+    "hold_conf": 0.8127775221909653,
     "peak_r": 3.406722601681577,
     "mae_r": -0.06691019562752729,
     "bars_to_peak": 44,
-    "stall_count": 8,
+    "stall_count": 9,
     "trail_tightened": false,
     "be_level": 1711.6522583893827
    },
@@ -160,18 +168,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 51,
+    "bars": 52,
     "tp1_done": false,
     "best_close": 0.2544,
     "realized": 0.7752394192079568,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8798343984055164,
+    "hold_conf": 0.8527706843435505,
     "peak_r": 3.786467905807659,
     "mae_r": -0.1634520628054166,
     "bars_to_peak": 43,
-    "stall_count": 8,
+    "stall_count": 9,
     "trail_tightened": false,
     "be_level": 0.287715754687177
    },
@@ -210,7 +218,7 @@
      ]
     ],
     "adds": 0,
-    "bars": 46,
+    "bars": 47,
     "tp1_done": false,
     "best_close": 51336.7,
     "realized": 0.6925956309740108,
@@ -221,7 +229,7 @@
     "peak_r": 5.204496264526692,
     "mae_r": -0.20277427595836528,
     "bars_to_peak": 45,
-    "stall_count": 1,
+    "stall_count": 2,
     "trail_tightened": false,
     "be_level": 60641.93791530462
    },
@@ -260,7 +268,7 @@
      ]
     ],
     "adds": 0,
-    "bars": 15,
+    "bars": 16,
     "tp1_done": false,
     "best_close": 0.8447,
     "realized": -0.06596599404417752,
@@ -271,59 +279,9 @@
     "peak_r": 3.253351321523362,
     "mae_r": -0.03801412002277988,
     "bars_to_peak": 13,
-    "stall_count": 2,
+    "stall_count": 3,
     "trail_tightened": false,
     "be_level": 0.909928762774602
-   },
-   "HYPE": {
-    "sym": "HYPE",
-    "direction": -1,
-    "conf": 0.7694146833433024,
-    "setup": "RCL_S",
-    "regime": "TREND_DOWN",
-    "entry": 62.6363956,
-    "sl": 67.86636604457034,
-    "sl0": 67.86636604457034,
-    "tp1": 0.0,
-    "notional": 958.114716155277,
-    "margin": 479.0573580776385,
-    "risk_amt": 80.00000000000001,
-    "leverage": 2.0,
-    "liq_price": 93.328229444,
-    "opened_ts": "2026-12-03 20:00:00+00:00",
-    "risk_frac": 0.0004790573580776385,
-    "init_stop_frac": 0.08349730846534122,
-    "meta": {
-     "c_base": 0.7019660909272165,
-     "c_fit": 1.0,
-     "c_align": 0.6666666666666666,
-     "c_fund": 0.0,
-     "c_base_pct": 0.9083333333333333,
-     "hold_entry": 0.7025,
-     "atr_entry": 1.7610815499155925,
-     "bias4h_entry": -1
-    },
-    "tranches": [
-     [
-      62.6363956,
-      958.114716155277
-     ]
-    ],
-    "adds": 0,
-    "bars": 1,
-    "tp1_done": false,
-    "best_close": 62.6363956,
-    "realized": 0.0,
-    "bias_flip_streak": 1,
-    "fade_streak": 0,
-    "loss_fade_streak": 0,
-    "hold_conf": 0.6633099530484399,
-    "peak_r": 0.0,
-    "mae_r": -0.35346364182979007,
-    "bars_to_peak": 0,
-    "stall_count": 1,
-    "trail_tightened": false,
-    "be_level": 0.0
    }
   },
   "pendings": []
@@ -333,16 +291,14 @@
   "ETH|2026-12-01 17:00:00+00:00": "4298b798-76e3-816f-bf74-c3be36ee6dd5",
   "ONDO|2026-12-01 18:00:00+00:00": "4298b798-76e3-8105-a6ac-d60fe33331c9",
   "BTC|2026-12-01 23:00:00+00:00": "42a8b798-76e3-81fc-ad72-df00d9bed2dc",
-  "XRP|2026-12-03 06:00:00+00:00": "42b8b798-76e3-8198-b755-df9b1df2f6ec",
-  "HYPE|2026-12-03 20:00:00+00:00": "42b8b798-76e3-81da-8ced-d51b20ad5aea"
+  "XRP|2026-12-03 06:00:00+00:00": "42b8b798-76e3-8198-b755-df9b1df2f6ec"
  },
  "shadow_seats": {
   "SUI|2026-12-01 14:00:00+00:00": "Live-Blocked",
   "ETH|2026-12-01 17:00:00+00:00": "Live-Blocked",
   "ONDO|2026-12-01 18:00:00+00:00": "Live-Blocked",
   "BTC|2026-12-01 23:00:00+00:00": "Live-Blocked",
-  "XRP|2026-12-03 06:00:00+00:00": "Live-Blocked",
-  "HYPE|2026-12-03 20:00:00+00:00": "Live-Blocked"
+  "XRP|2026-12-03 06:00:00+00:00": "Live-Blocked"
  },
  "shadow_closed_keys": [
   "SUI|2026-08-01 19:00:00+00:00",
@@ -575,12 +531,13 @@
   "SOL|2026-12-03 00:00:00+00:00",
   "HYPE|2026-12-03 00:00:00+00:00",
   "DOGE|2026-12-03 00:00:00+00:00",
-  "ADA|2026-12-03 10:00:00+00:00"
+  "ADA|2026-12-03 10:00:00+00:00",
+  "HYPE|2026-12-03 20:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2026-12-03 21:00:00+00:00",
- "last_bar": "2026-12-03 20:00:00+00:00",
- "equity": 24116.12058473486,
+ "anchor": "2026-12-03 22:00:00+00:00",
+ "last_bar": "2026-12-03 21:00:00+00:00",
+ "equity": 24019.6437650727,
  "carry": {
   "cash": 23461.744781713456,
   "peak": 28701.98386769757,
@@ -624,7 +581,7 @@
      ]
     ],
     "adds": 0,
-    "bars": 55,
+    "bars": 56,
     "tp1_done": false,
     "best_close": 51336.7,
     "realized": 1.5336649856671296,
@@ -635,7 +592,7 @@
     "peak_r": 7.978630132890612,
     "mae_r": -0.3861110687411762,
     "bars_to_peak": 54,
-    "stall_count": 1,
+    "stall_count": 2,
     "trail_tightened": false,
     "be_level": 61199.076054613506
    }
@@ -717,5 +674,5 @@
   "ETH|2026-11-27 12:00:00+00:00",
   "SOL|2026-11-30 12:00:00+00:00"
  ],
- "last_run": "2026-12-03 21:03:55.735449+00:00"
+ "last_run": "2026-12-03 22:03:40.406302+00:00"
 }
