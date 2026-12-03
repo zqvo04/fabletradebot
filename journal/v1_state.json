@@ -24,11 +24,11 @@
   ],
   "cooldown": {
    "ADA": {
-    "bars": 4,
+    "bars": 3,
     "exp": true
    },
    "HYPE": {
-    "bars": 11,
+    "bars": 10,
     "exp": true
    }
   },
@@ -68,18 +68,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 56,
+    "bars": 57,
     "tp1_done": false,
     "best_close": 0.601,
     "realized": 0.7220312446947001,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8011749697037354,
+    "hold_conf": 0.7945087780280232,
     "peak_r": 5.174616262582431,
     "mae_r": -0.4827655444838796,
     "bars_to_peak": 47,
-    "stall_count": 9,
+    "stall_count": 10,
     "trail_tightened": false,
     "be_level": 0.683350106647585
    },
@@ -118,18 +118,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 53,
+    "bars": 54,
     "tp1_done": false,
     "best_close": 1509.21,
     "realized": 0.3020772986417898,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8127775221909653,
+    "hold_conf": 0.8182809628060811,
     "peak_r": 3.406722601681577,
     "mae_r": -0.06691019562752729,
     "bars_to_peak": 44,
-    "stall_count": 9,
+    "stall_count": 10,
     "trail_tightened": false,
     "be_level": 1711.6522583893827
    },
@@ -168,18 +168,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 52,
+    "bars": 53,
     "tp1_done": false,
     "best_close": 0.2544,
     "realized": 0.7752394192079568,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8527706843435505,
+    "hold_conf": 0.8448148510776188,
     "peak_r": 3.786467905807659,
     "mae_r": -0.1634520628054166,
     "bars_to_peak": 43,
-    "stall_count": 9,
+    "stall_count": 10,
     "trail_tightened": false,
     "be_level": 0.287715754687177
    },
@@ -218,7 +218,7 @@
      ]
     ],
     "adds": 0,
-    "bars": 47,
+    "bars": 48,
     "tp1_done": false,
     "best_close": 51336.7,
     "realized": 0.6925956309740108,
@@ -229,7 +229,7 @@
     "peak_r": 5.204496264526692,
     "mae_r": -0.20277427595836528,
     "bars_to_peak": 45,
-    "stall_count": 2,
+    "stall_count": 3,
     "trail_tightened": false,
     "be_level": 60641.93791530462
    },
@@ -268,7 +268,7 @@
      ]
     ],
     "adds": 0,
-    "bars": 16,
+    "bars": 17,
     "tp1_done": false,
     "best_close": 0.8447,
     "realized": -0.06596599404417752,
@@ -279,7 +279,7 @@
     "peak_r": 3.253351321523362,
     "mae_r": -0.03801412002277988,
     "bars_to_peak": 13,
-    "stall_count": 3,
+    "stall_count": 4,
     "trail_tightened": false,
     "be_level": 0.909928762774602
    }
@@ -535,9 +535,9 @@
   "HYPE|2026-12-03 20:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2026-12-03 22:00:00+00:00",
- "last_bar": "2026-12-03 21:00:00+00:00",
- "equity": 24019.6437650727,
+ "anchor": "2026-12-03 23:00:00+00:00",
+ "last_bar": "2026-12-03 22:00:00+00:00",
+ "equity": 24022.257788284816,
  "carry": {
   "cash": 23461.744781713456,
   "peak": 28701.98386769757,
@@ -581,7 +581,7 @@
      ]
     ],
     "adds": 0,
-    "bars": 56,
+    "bars": 57,
     "tp1_done": false,
     "best_close": 51336.7,
     "realized": 1.5336649856671296,
@@ -592,7 +592,7 @@
     "peak_r": 7.978630132890612,
     "mae_r": -0.3861110687411762,
     "bars_to_peak": 54,
-    "stall_count": 2,
+    "stall_count": 3,
     "trail_tightened": false,
     "be_level": 61199.076054613506
    }
@@ -674,5 +674,5 @@
   "ETH|2026-11-27 12:00:00+00:00",
   "SOL|2026-11-30 12:00:00+00:00"
  ],
- "last_run": "2026-12-03 22:03:40.406302+00:00"
+ "last_run": "2026-12-03 23:03:40.374102+00:00"
 }
