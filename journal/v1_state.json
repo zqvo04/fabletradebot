@@ -12,7 +12,7 @@
   ],
   "cooldown": {
    "HYPE": {
-    "bars": 6,
+    "bars": 5,
     "exp": true
    }
   },
@@ -52,18 +52,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 16,
+    "bars": 17,
     "tp1_done": false,
     "best_close": 0.5768,
     "realized": 0.2487827295375,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.7184141383738591,
+    "hold_conf": 0.7338131454931801,
     "peak_r": 0.5163512935729883,
     "mae_r": -0.7671684157103847,
     "bars_to_peak": 1,
-    "stall_count": 15,
+    "stall_count": 16,
     "trail_tightened": false,
     "be_level": 0.0
    }
@@ -317,8 +317,8 @@
   "HYPE|2026-12-12 17:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2026-12-13 10:00:00+00:00",
- "last_bar": "2026-12-13 09:00:00+00:00",
+ "anchor": "2026-12-13 11:00:00+00:00",
+ "last_bar": "2026-12-13 10:00:00+00:00",
  "equity": 24004.318337651956,
  "carry": {
   "cash": 24004.318337651956,
@@ -333,12 +333,33 @@
   ],
   "cooldown": {
    "HYPE": {
-    "bars": 6,
+    "bars": 5,
     "exp": true
    }
   },
   "positions": {},
-  "pendings": []
+  "pendings": [
+   {
+    "sym": "SUI",
+    "direction": -1,
+    "conf": 0.831049062677887,
+    "sl": 0.5944426833395836,
+    "setup": "PBK_S",
+    "regime": "TREND_DOWN",
+    "decided_ts": "2026-12-13 10:00:00+00:00",
+    "meta": {
+     "c_base": 0.6928164775961582,
+     "c_fit": 1.0,
+     "c_align": 1.0,
+     "c_fund": 0.0,
+     "c_base_pct": 0.8708333333333332,
+     "hold_entry": 0.7338,
+     "atr_entry": 0.0047378055659726285,
+     "bias4h_entry": 1
+    },
+    "hold_dec": 0.7338131454931801
+   }
+  ]
  },
  "pages": {},
  "closed_keys": [
@@ -415,5 +436,5 @@
   "BTC|2026-12-01 14:00:00+00:00",
   "HYPE|2026-12-12 17:00:00+00:00"
  ],
- "last_run": "2026-12-13 10:03:40.519609+00:00"
+ "last_run": "2026-12-13 11:03:39.981715+00:00"
 }
