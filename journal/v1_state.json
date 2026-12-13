@@ -19,7 +19,7 @@
     "setup": "PBK_S",
     "regime": "TREND_DOWN",
     "entry": 0.5821505,
-    "sl": 0.590202333164792,
+    "sl": 0.5897378807958783,
     "sl0": 0.5925126314918692,
     "tp1": 0.0,
     "notional": 3000.0,
@@ -47,18 +47,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 25,
+    "bars": 26,
     "tp1_done": false,
     "best_close": 0.5768,
     "realized": 0.34423616624069997,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.7602902506756167,
+    "hold_conf": 0.7567833873851452,
     "peak_r": 0.5163512935729883,
     "mae_r": -0.7671684157103847,
     "bars_to_peak": 1,
-    "stall_count": 24,
+    "stall_count": 25,
     "trail_tightened": true,
     "be_level": 0.0
    },
@@ -97,18 +97,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 2,
+    "bars": 3,
     "tp1_done": false,
     "best_close": 60.9574036,
     "realized": 0.0,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.6686527101206053,
+    "hold_conf": 0.6542995557740878,
     "peak_r": 0.0,
-    "mae_r": -0.4564796161874315,
+    "mae_r": -0.5775037782217787,
     "bars_to_peak": 0,
-    "stall_count": 2,
+    "stall_count": 3,
     "trail_tightened": false,
     "be_level": 0.0
    }
@@ -364,9 +364,9 @@
   "HYPE|2026-12-12 17:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2026-12-13 19:00:00+00:00",
- "last_bar": "2026-12-13 18:00:00+00:00",
- "equity": 24014.594833745974,
+ "anchor": "2026-12-13 20:00:00+00:00",
+ "last_bar": "2026-12-13 19:00:00+00:00",
+ "equity": 24012.746291192714,
  "carry": {
   "cash": 24004.318337651956,
   "peak": 28701.98386769757,
@@ -415,18 +415,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 8,
+    "bars": 9,
     "tp1_done": false,
     "best_close": 0.5791,
     "realized": 0.1145647340523262,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.7602902506756167,
+    "hold_conf": 0.7567833873851452,
     "peak_r": 0.5200553091823352,
     "mae_r": 0.0,
     "bars_to_peak": 6,
-    "stall_count": 2,
+    "stall_count": 3,
     "trail_tightened": false,
     "be_level": 0.0
    }
@@ -510,5 +510,5 @@
   "BTC|2026-12-01 14:00:00+00:00",
   "HYPE|2026-12-12 17:00:00+00:00"
  ],
- "last_run": "2026-12-13 19:03:46.147341+00:00"
+ "last_run": "2026-12-13 20:03:42.142933+00:00"
 }
