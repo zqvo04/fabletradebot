@@ -47,18 +47,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 32,
+    "bars": 33,
     "tp1_done": false,
     "best_close": 0.573,
     "realized": 0.33536829105719995,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8204710055274685,
+    "hold_conf": 0.7932785554676746,
     "peak_r": 0.8830712105110978,
     "mae_r": -0.7671684157103847,
     "bars_to_peak": 32,
-    "stall_count": 0,
+    "stall_count": 1,
     "trail_tightened": true,
     "be_level": 0.0
    },
@@ -97,18 +97,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 9,
+    "bars": 10,
     "tp1_done": false,
     "best_close": 60.633,
     "realized": 0.2407493524695,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.6936150114575023,
+    "hold_conf": 0.6818592813053593,
     "peak_r": 0.27648361866849497,
     "mae_r": -0.8408591730711796,
     "bars_to_peak": 9,
-    "stall_count": 0,
+    "stall_count": 1,
     "trail_tightened": false,
     "be_level": 0.0
    }
@@ -364,9 +364,9 @@
   "HYPE|2026-12-12 17:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2026-12-14 02:00:00+00:00",
- "last_bar": "2026-12-14 01:00:00+00:00",
- "equity": 24074.353732936535,
+ "anchor": "2026-12-14 03:00:00+00:00",
+ "last_bar": "2026-12-14 02:00:00+00:00",
+ "equity": 24042.928509531066,
  "carry": {
   "cash": 24004.318337651956,
   "peak": 28701.98386769757,
@@ -415,44 +415,23 @@
      ]
     ],
     "adds": 0,
-    "bars": 15,
+    "bars": 16,
     "tp1_done": false,
     "best_close": 0.573,
     "realized": 0.10392136910816131,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8204710055274685,
+    "hold_conf": 0.7932785554676746,
     "peak_r": 1.1244044429541236,
     "mae_r": 0.0,
     "bars_to_peak": 15,
-    "stall_count": 0,
+    "stall_count": 1,
     "trail_tightened": false,
     "be_level": 0.5893959316697919
    }
   },
-  "pendings": [
-   {
-    "sym": "HYPE",
-    "direction": -1,
-    "conf": 0.8712155353231252,
-    "sl": 62.370201559497964,
-    "setup": "PBK_S",
-    "regime": "TREND_DOWN",
-    "decided_ts": "2026-12-14 01:00:00+00:00",
-    "meta": {
-     "c_base": 0.7658464278602276,
-     "c_fit": 1.0,
-     "c_align": 1.0,
-     "c_fund": 0.0,
-     "c_base_pct": 0.9583333333333335,
-     "hold_entry": 0.6936,
-     "atr_entry": 0.5736692658299368,
-     "bias4h_entry": 1
-    },
-    "hold_dec": 0.6936150114575023
-   }
-  ]
+  "pendings": []
  },
  "pages": {
   "SUI|2026-12-13 11:00:00+00:00": "4358b798-76e3-8198-8e45-de5368328603"
@@ -531,5 +510,5 @@
   "BTC|2026-12-01 14:00:00+00:00",
   "HYPE|2026-12-12 17:00:00+00:00"
  ],
- "last_run": "2026-12-14 02:03:40.253734+00:00"
+ "last_run": "2026-12-14 03:03:40.427037+00:00"
 }
