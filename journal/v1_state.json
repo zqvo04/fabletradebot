@@ -12,7 +12,7 @@
   ],
   "cooldown": {
    "HYPE": {
-    "bars": 3,
+    "bars": 2,
     "exp": true
    }
   },
@@ -52,7 +52,7 @@
      ]
     ],
     "adds": 0,
-    "bars": 51,
+    "bars": 52,
     "tp1_done": false,
     "best_close": 0.5586,
     "realized": 0.49205815298819994,
@@ -63,7 +63,7 @@
     "peak_r": 2.272746685223922,
     "mae_r": -0.7671684157103847,
     "bars_to_peak": 51,
-    "stall_count": 0,
+    "stall_count": 1,
     "trail_tightened": true,
     "be_level": 0.0
    },
@@ -102,17 +102,17 @@
      ]
     ],
     "adds": 0,
-    "bars": 13,
+    "bars": 14,
     "tp1_done": false,
-    "best_close": 0.2071,
+    "best_close": 0.2065,
     "realized": 0.3,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
     "hold_conf": 0.8759046174570374,
-    "peak_r": 1.9442290413773338,
+    "peak_r": 2.0803395019825754,
     "mae_r": 0.0,
-    "bars_to_peak": 13,
+    "bars_to_peak": 14,
     "stall_count": 0,
     "trail_tightened": false,
     "be_level": 0.21787461216650944
@@ -152,17 +152,17 @@
      ]
     ],
     "adds": 0,
-    "bars": 13,
+    "bars": 14,
     "tp1_done": false,
-    "best_close": 0.1193,
+    "best_close": 0.1191,
     "realized": -0.6574025724107994,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
     "hold_conf": 0.886017287738295,
-    "peak_r": 2.4392625803245935,
+    "peak_r": 2.5271633010518193,
     "mae_r": 0.0,
-    "bars_to_peak": 13,
+    "bars_to_peak": 14,
     "stall_count": 0,
     "trail_tightened": false,
     "be_level": 0.12598768709973568
@@ -422,9 +422,9 @@
   "HYPE|2026-12-13 17:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2026-12-14 21:00:00+00:00",
- "last_bar": "2026-12-14 20:00:00+00:00",
- "equity": 24163.271837159464,
+ "anchor": "2026-12-14 22:00:00+00:00",
+ "last_bar": "2026-12-14 21:00:00+00:00",
+ "equity": 24157.726209499673,
  "carry": {
   "cash": 24004.318337651956,
   "peak": 28701.98386769757,
@@ -468,7 +468,7 @@
      ]
     ],
     "adds": 0,
-    "bars": 34,
+    "bars": 35,
     "tp1_done": false,
     "best_close": 0.5586,
     "realized": 0.2919830354118841,
@@ -479,68 +479,28 @@
     "peak_r": 2.5510646931694914,
     "mae_r": 0.0,
     "bars_to_peak": 34,
-    "stall_count": 0,
+    "stall_count": 1,
     "trail_tightened": false,
     "be_level": 0.5893959316697919
    }
   },
   "pendings": [
    {
-    "sym": "ADA",
-    "direction": -1,
-    "conf": 0.6329249476544775,
-    "sl": 0.12168741625315722,
-    "setup": "BRK_S",
-    "regime": "TREND_DOWN",
-    "decided_ts": "2026-12-14 20:00:00+00:00",
-    "meta": {
-     "c_base": 0.5144089957354135,
-     "c_fit": 1.0,
-     "c_align": 1.0,
-     "c_fund": -0.1,
-     "c_base_pct": 0.9583333333333335,
-     "hold_entry": 0.886,
-     "atr_entry": 0.0011937081265786084,
-     "bias4h_entry": 1
-    },
-    "hold_dec": 0.886017287738295
-   },
-   {
-    "sym": "HYPE",
-    "direction": -1,
-    "conf": 0.781556353522695,
-    "sl": 63.94471099140691,
-    "setup": "PBK_S",
-    "regime": "TREND_DOWN",
-    "decided_ts": "2026-12-14 20:00:00+00:00",
-    "meta": {
-     "c_base": 0.6028297336776274,
-     "c_fit": 1.0,
-     "c_align": 1.0,
-     "c_fund": 0.0,
-     "c_base_pct": 0.7958333333333333,
-     "hold_entry": 0.6522,
-     "atr_entry": 0.817851652344844,
-     "bias4h_entry": 1
-    },
-    "hold_dec": 0.6522350660582446
-   },
-   {
     "sym": "ONDO",
     "direction": -1,
-    "conf": 0.841063659520114,
-    "sl": 0.2118061596262365,
+    "conf": 0.6521179889872084,
+    "sl": 0.21131286251007675,
     "setup": "BRK_S",
     "regime": "TREND_DOWN",
-    "decided_ts": "2026-12-14 20:00:00+00:00",
+    "decided_ts": "2026-12-14 21:00:00+00:00",
     "meta": {
-     "c_base": 0.7110248354911164,
+     "c_base": 0.3674872527040152,
      "c_fit": 1.0,
      "c_align": 1.0,
      "c_fund": 0.0,
-     "c_base_pct": 1.0,
+     "c_base_pct": 0.6833333333333332,
      "hold_entry": 0.8759,
-     "atr_entry": 0.0023530798131182495,
+     "atr_entry": 0.002406431255038376,
      "bias4h_entry": 1
     },
     "hold_dec": 0.8759046174570374
@@ -624,5 +584,5 @@
   "BTC|2026-12-01 14:00:00+00:00",
   "HYPE|2026-12-12 17:00:00+00:00"
  ],
- "last_run": "2026-12-14 21:03:43.592815+00:00"
+ "last_run": "2026-12-14 22:03:37.459667+00:00"
 }
