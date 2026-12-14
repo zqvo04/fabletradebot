@@ -42,18 +42,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 39,
+    "bars": 40,
     "tp1_done": false,
     "best_close": 0.573,
     "realized": 0.39189315214019993,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.7912810453157583,
+    "hold_conf": 0.7879955691138146,
     "peak_r": 0.8830712105110978,
     "mae_r": -0.7671684157103847,
     "bars_to_peak": 32,
-    "stall_count": 7,
+    "stall_count": 8,
     "trail_tightened": true,
     "be_level": 0.0
    },
@@ -92,18 +92,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 16,
+    "bars": 17,
     "tp1_done": false,
     "best_close": 60.633,
     "realized": 0.4998767585442,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.6593954142077564,
+    "hold_conf": 0.6670395615984585,
     "peak_r": 0.27648361866849497,
     "mae_r": -0.8408591730711796,
     "bars_to_peak": 9,
-    "stall_count": 7,
+    "stall_count": 8,
     "trail_tightened": false,
     "be_level": 0.0
    },
@@ -142,17 +142,17 @@
      ]
     ],
     "adds": 0,
-    "bars": 1,
+    "bars": 2,
     "tp1_done": false,
-    "best_close": 0.2148,
+    "best_close": 0.2145,
     "realized": 0.0,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8182774774593783,
-    "peak_r": 0.19747813027678304,
+    "hold_conf": 0.8221952012268586,
+    "peak_r": 0.26553336057940086,
     "mae_r": 0.0,
-    "bars_to_peak": 1,
+    "bars_to_peak": 2,
     "stall_count": 0,
     "trail_tightened": false,
     "be_level": 0.0
@@ -192,17 +192,17 @@
      ]
     ],
     "adds": 0,
-    "bars": 1,
+    "bars": 2,
     "tp1_done": false,
-    "best_close": 0.124,
+    "best_close": 0.1239,
     "realized": 0.0,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8026940578435395,
-    "peak_r": 0.3735956432348488,
+    "hold_conf": 0.8052785089036711,
+    "peak_r": 0.4175460035984617,
     "mae_r": 0.0,
-    "bars_to_peak": 1,
+    "bars_to_peak": 2,
     "stall_count": 0,
     "trail_tightened": false,
     "be_level": 0.0
@@ -463,9 +463,9 @@
   "HYPE|2026-12-12 17:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2026-12-14 09:00:00+00:00",
- "last_bar": "2026-12-14 08:00:00+00:00",
- "equity": 24047.309617526647,
+ "anchor": "2026-12-14 10:00:00+00:00",
+ "last_bar": "2026-12-14 09:00:00+00:00",
+ "equity": 24043.612532420124,
  "carry": {
   "cash": 24004.318337651956,
   "peak": 28701.98386769757,
@@ -509,64 +509,23 @@
      ]
     ],
     "adds": 0,
-    "bars": 22,
+    "bars": 23,
     "tp1_done": false,
     "best_close": 0.573,
     "realized": 0.17176340707955562,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.7912810453157583,
+    "hold_conf": 0.7879955691138146,
     "peak_r": 1.1244044429541236,
     "mae_r": 0.0,
     "bars_to_peak": 15,
-    "stall_count": 7,
+    "stall_count": 8,
     "trail_tightened": false,
     "be_level": 0.5893959316697919
    }
   },
-  "pendings": [
-   {
-    "sym": "ADA",
-    "direction": -1,
-    "conf": 0.8523179561600036,
-    "sl": 0.12714066747093766,
-    "setup": "PBK_S",
-    "regime": "TREND_DOWN",
-    "decided_ts": "2026-12-14 08:00:00+00:00",
-    "meta": {
-     "c_base": 0.7314871930181885,
-     "c_fit": 1.0,
-     "c_align": 1.0,
-     "c_fund": 0.0,
-     "c_base_pct": 0.9333333333333332,
-     "hold_entry": 0.8027,
-     "atr_entry": 0.0010677791182294302,
-     "bias4h_entry": 1
-    },
-    "hold_dec": 0.8026940578435395
-   },
-   {
-    "sym": "ONDO",
-    "direction": -1,
-    "conf": 0.8374294339659485,
-    "sl": 0.219739781921341,
-    "setup": "PBK_S",
-    "regime": "TREND_DOWN",
-    "decided_ts": "2026-12-14 08:00:00+00:00",
-    "meta": {
-     "c_base": 0.704417152665361,
-     "c_fit": 1.0,
-     "c_align": 1.0,
-     "c_fund": 0.0,
-     "c_base_pct": 0.8625,
-     "hold_entry": 0.8183,
-     "atr_entry": 0.00223296986890163,
-     "bias4h_entry": 1
-    },
-    "hold_dec": 0.8182774774593783
-   }
-  ]
+  "pendings": []
  },
  "pages": {
   "SUI|2026-12-13 11:00:00+00:00": "4358b798-76e3-8198-8e45-de5368328603"
@@ -645,5 +604,5 @@
   "BTC|2026-12-01 14:00:00+00:00",
   "HYPE|2026-12-12 17:00:00+00:00"
  ],
- "last_run": "2026-12-14 09:03:41.008882+00:00"
+ "last_run": "2026-12-14 10:03:43.669701+00:00"
 }
