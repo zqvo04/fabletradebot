@@ -12,7 +12,7 @@
   ],
   "cooldown": {
    "HYPE": {
-    "bars": 10,
+    "bars": 9,
     "exp": true
    }
   },
@@ -52,18 +52,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 44,
+    "bars": 45,
     "tp1_done": false,
     "best_close": 0.573,
     "realized": 0.39189315214019993,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.7876116414596166,
+    "hold_conf": 0.7949089065835777,
     "peak_r": 0.8830712105110978,
     "mae_r": -0.7671684157103847,
     "bars_to_peak": 32,
-    "stall_count": 12,
+    "stall_count": 13,
     "trail_tightened": true,
     "be_level": 0.0
    },
@@ -102,18 +102,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 6,
+    "bars": 7,
     "tp1_done": false,
     "best_close": 0.2127,
     "realized": 0.0,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8366603341260471,
+    "hold_conf": 0.8393313863965177,
     "peak_r": 0.673864742395114,
     "mae_r": 0.0,
     "bars_to_peak": 5,
-    "stall_count": 1,
+    "stall_count": 2,
     "trail_tightened": false,
     "be_level": 0.0
    },
@@ -152,18 +152,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 6,
+    "bars": 7,
     "tp1_done": false,
     "best_close": 0.1232,
     "realized": 0.0,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8222221546327408,
+    "hold_conf": 0.8274401146880055,
     "peak_r": 0.7251985261437397,
     "mae_r": 0.0,
     "bars_to_peak": 5,
-    "stall_count": 1,
+    "stall_count": 2,
     "trail_tightened": false,
     "be_level": 0.0
    }
@@ -422,9 +422,9 @@
   "HYPE|2026-12-13 17:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2026-12-14 14:00:00+00:00",
- "last_bar": "2026-12-14 13:00:00+00:00",
- "equity": 24029.440372845107,
+ "anchor": "2026-12-14 15:00:00+00:00",
+ "last_bar": "2026-12-14 14:00:00+00:00",
+ "equity": 24037.450723909245,
  "carry": {
   "cash": 24004.318337651956,
   "peak": 28701.98386769757,
@@ -468,18 +468,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 27,
+    "bars": 28,
     "tp1_done": false,
     "best_close": 0.573,
     "realized": 0.17176340707955562,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.7876116414596166,
+    "hold_conf": 0.7949089065835777,
     "peak_r": 1.1244044429541236,
     "mae_r": 0.0,
     "bars_to_peak": 15,
-    "stall_count": 12,
+    "stall_count": 13,
     "trail_tightened": false,
     "be_level": 0.5893959316697919
    }
@@ -563,5 +563,5 @@
   "BTC|2026-12-01 14:00:00+00:00",
   "HYPE|2026-12-12 17:00:00+00:00"
  ],
- "last_run": "2026-12-14 14:03:42.656226+00:00"
+ "last_run": "2026-12-14 15:03:39.965243+00:00"
 }
