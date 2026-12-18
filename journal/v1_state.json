@@ -16,7 +16,7 @@
   ],
   "cooldown": {
    "SUI": {
-    "bars": 11,
+    "bars": 10,
     "exp": true
    }
   },
@@ -56,18 +56,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 19,
+    "bars": 20,
     "tp1_done": false,
     "best_close": 0.2035,
     "realized": 0.2619671000460544,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.6638768688555639,
+    "hold_conf": 0.632174290413273,
     "peak_r": 0.1811302980704289,
     "mae_r": -0.7657128474441421,
     "bars_to_peak": 14,
-    "stall_count": 5,
+    "stall_count": 6,
     "trail_tightened": false,
     "be_level": 0.0
    },
@@ -106,18 +106,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 19,
+    "bars": 20,
     "tp1_done": false,
     "best_close": 0.1255,
     "realized": 0.35636390394308975,
-    "bias_flip_streak": 0,
-    "fade_streak": 0,
-    "loss_fade_streak": 0,
-    "hold_conf": 0.5737742570519372,
+    "bias_flip_streak": 1,
+    "fade_streak": 1,
+    "loss_fade_streak": 1,
+    "hold_conf": 0.4248012911732658,
     "peak_r": 0.23690545650696487,
     "mae_r": -0.5707826493392989,
     "bars_to_peak": 14,
-    "stall_count": 5,
+    "stall_count": 6,
     "trail_tightened": false,
     "be_level": 0.0
    }
@@ -379,9 +379,9 @@
   "SUI|2026-12-18 00:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2026-12-18 19:00:00+00:00",
- "last_bar": "2026-12-18 18:00:00+00:00",
- "equity": 24119.397649923467,
+ "anchor": "2026-12-18 20:00:00+00:00",
+ "last_bar": "2026-12-18 19:00:00+00:00",
+ "equity": 24122.50066262243,
  "carry": {
   "cash": 24183.65254736679,
   "peak": 28701.98386769757,
@@ -430,18 +430,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 16,
+    "bars": 17,
     "tp1_done": false,
     "best_close": 0.2035,
     "realized": 0.3212792323436405,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.6638768688555639,
+    "hold_conf": 0.632174290413273,
     "peak_r": 0.28674794951133625,
     "mae_r": -0.6675602098275615,
     "bars_to_peak": 11,
-    "stall_count": 5,
+    "stall_count": 6,
     "trail_tightened": false,
     "be_level": 0.0
    }
@@ -527,5 +527,5 @@
   "SUI|2026-12-13 11:00:00+00:00",
   "HYPE|2026-12-18 00:00:00+00:00"
  ],
- "last_run": "2026-12-18 19:03:48.340937+00:00"
+ "last_run": "2026-12-18 20:03:50.319155+00:00"
 }
