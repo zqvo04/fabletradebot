@@ -42,17 +42,17 @@
      ]
     ],
     "adds": 0,
-    "bars": 2,
+    "bars": 3,
     "tp1_done": false,
-    "best_close": 0.1951,
+    "best_close": 0.1924,
     "realized": 0.0,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
     "hold_conf": 0.8642908951915897,
-    "peak_r": 0.11377557345892274,
+    "peak_r": 0.2103483214152296,
     "mae_r": -0.06148608023956017,
-    "bars_to_peak": 2,
+    "bars_to_peak": 3,
     "stall_count": 0,
     "trail_tightened": false,
     "be_level": 0.0
@@ -316,9 +316,9 @@
   "ONDO|2026-12-19 18:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2026-12-20 20:00:00+00:00",
- "last_bar": "2026-12-20 19:00:00+00:00",
- "equity": 24104.204996169843,
+ "anchor": "2026-12-20 21:00:00+00:00",
+ "last_bar": "2026-12-20 20:00:00+00:00",
+ "equity": 24113.511997787187,
  "carry": {
   "cash": 24093.24010733106,
   "peak": 28701.98386769757,
@@ -362,17 +362,17 @@
      ]
     ],
     "adds": 0,
-    "bars": 2,
+    "bars": 3,
     "tp1_done": false,
-    "best_close": 0.1951,
+    "best_close": 0.1924,
     "realized": 0.0,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
     "hold_conf": 0.8642908951915897,
-    "peak_r": 0.11377557345892274,
+    "peak_r": 0.2103483214152296,
     "mae_r": -0.061486080239560176,
-    "bars_to_peak": 2,
+    "bars_to_peak": 3,
     "stall_count": 0,
     "trail_tightened": false,
     "be_level": 0.0
@@ -461,5 +461,5 @@
   "ONDO|2026-12-18 03:00:00+00:00",
   "ONDO|2026-12-19 18:00:00+00:00"
  ],
- "last_run": "2026-12-20 20:03:45.838653+00:00"
+ "last_run": "2026-12-20 21:36:11.002239+00:00"
 }
