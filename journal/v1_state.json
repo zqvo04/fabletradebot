@@ -5,67 +5,17 @@
   "dd_frozen": false,
   "circuit_until": null,
   "loss_log": [],
-  "cooldown": {},
-  "positions": {
+  "cooldown": {
    "ONDO": {
-    "sym": "ONDO",
-    "direction": -1,
-    "conf": 0.9209037303994125,
-    "setup": "RCL_S",
-    "regime": "TREND_DOWN",
-    "entry": 0.19828095999999998,
-    "sl": 0.2262391579092237,
-    "sl0": 0.2262391579092237,
-    "tp1": 0.0,
-    "notional": 567.3640644330226,
-    "margin": 283.6820322165113,
-    "risk_amt": 80.00000000000001,
-    "leverage": 2.0,
-    "liq_price": 0.29543863039999996,
-    "opened_ts": "2026-12-20 18:00:00+00:00",
-    "risk_frac": 0.0002836820322165113,
-    "init_stop_frac": 0.14100293799880592,
-    "meta": {
-     "c_base": 0.8561886007262046,
-     "c_fit": 1.0,
-     "c_align": 1.0,
-     "c_fund": 0.0,
-     "c_base_pct": 0.9916666666666667,
-     "hold_entry": 0.8105,
-     "atr_entry": 0.003576921697826658,
-     "bias4h_entry": 1
-    },
-    "tranches": [
-     [
-      0.19828095999999998,
-      567.3640644330226
-     ]
-    ],
-    "adds": 0,
-    "bars": 5,
-    "tp1_done": false,
-    "best_close": 0.1881,
-    "realized": 0.0,
-    "bias_flip_streak": 0,
-    "fade_streak": 0,
-    "loss_fade_streak": 0,
-    "hold_conf": 0.8642908951915897,
-    "peak_r": 0.3641493644567549,
-    "mae_r": -0.06148608023956017,
-    "bars_to_peak": 5,
-    "stall_count": 0,
-    "trail_tightened": false,
-    "be_level": 0.0
+    "bars": 11,
+    "exp": true
    }
   },
+  "positions": {},
   "pendings": []
  },
- "shadow_pages": {
-  "ONDO|2026-12-20 18:00:00+00:00": "43c8b798-76e3-81b8-b188-f40e1fda4ec7"
- },
- "shadow_seats": {
-  "ONDO|2026-12-20 18:00:00+00:00": "Live-Taken"
- },
+ "shadow_pages": {},
+ "shadow_seats": {},
  "shadow_closed_keys": [
   "SUI|2026-08-01 19:00:00+00:00",
   "SOL|2026-08-01 18:00:00+00:00",
@@ -313,76 +263,29 @@
   "SUI|2026-12-18 00:00:00+00:00",
   "ADA|2026-12-18 00:00:00+00:00",
   "ONDO|2026-12-18 00:00:00+00:00",
-  "ONDO|2026-12-19 18:00:00+00:00"
+  "ONDO|2026-12-19 18:00:00+00:00",
+  "ONDO|2026-12-20 18:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2026-12-20 23:00:00+00:00",
- "last_bar": "2026-12-20 22:00:00+00:00",
- "equity": 24128.334259622217,
+ "anchor": "2026-12-21 00:00:00+00:00",
+ "last_bar": "2026-12-20 23:00:00+00:00",
+ "equity": 24128.296476780568,
  "carry": {
-  "cash": 24093.24010733106,
+  "cash": 24128.296476780568,
   "peak": 28701.98386769757,
   "dd_frozen": true,
   "circuit_until": null,
   "loss_log": [],
-  "cooldown": {},
-  "positions": {
+  "cooldown": {
    "ONDO": {
-    "sym": "ONDO",
-    "direction": -1,
-    "conf": 0.9209037303994125,
-    "setup": "RCL_S",
-    "regime": "TREND_DOWN",
-    "entry": 0.19828095999999998,
-    "sl": 0.2262391579092237,
-    "sl0": 0.2262391579092237,
-    "tp1": 0.0,
-    "notional": 683.4819316328033,
-    "margin": 341.7409658164016,
-    "risk_amt": 96.37296042932427,
-    "leverage": 2.0,
-    "liq_price": 0.29543863039999996,
-    "opened_ts": "2026-12-20 18:00:00+00:00",
-    "risk_frac": 0.00014184101610825565,
-    "init_stop_frac": 0.14100293799880592,
-    "meta": {
-     "c_base": 0.8561886007262046,
-     "c_fit": 1.0,
-     "c_align": 1.0,
-     "c_fund": 0.0,
-     "c_base_pct": 0.9916666666666667,
-     "hold_entry": 0.8105,
-     "atr_entry": 0.003576921697826658,
-     "bias4h_entry": 1
-    },
-    "tranches": [
-     [
-      0.19828095999999998,
-      683.4819316328033
-     ]
-    ],
-    "adds": 0,
-    "bars": 5,
-    "tp1_done": false,
-    "best_close": 0.1881,
-    "realized": 0.0,
-    "bias_flip_streak": 0,
-    "fade_streak": 0,
-    "loss_fade_streak": 0,
-    "hold_conf": 0.8642908951915897,
-    "peak_r": 0.36414936445675494,
-    "mae_r": -0.061486080239560176,
-    "bars_to_peak": 5,
-    "stall_count": 0,
-    "trail_tightened": false,
-    "be_level": 0.0
+    "bars": 11,
+    "exp": true
    }
   },
+  "positions": {},
   "pendings": []
  },
- "pages": {
-  "ONDO|2026-12-20 18:00:00+00:00": "43c8b798-76e3-81d6-b7a6-db78d747a622"
- },
+ "pages": {},
  "closed_keys": [
   "DOGE|2026-07-22 13:00:00+00:00",
   "XRP|2026-07-26 13:00:00+00:00",
@@ -459,7 +362,8 @@
   "SUI|2026-12-13 11:00:00+00:00",
   "HYPE|2026-12-18 00:00:00+00:00",
   "ONDO|2026-12-18 03:00:00+00:00",
-  "ONDO|2026-12-19 18:00:00+00:00"
+  "ONDO|2026-12-19 18:00:00+00:00",
+  "ONDO|2026-12-20 18:00:00+00:00"
  ],
- "last_run": "2026-12-20 23:03:46.365751+00:00"
+ "last_run": "2026-12-21 00:03:40.635331+00:00"
 }
