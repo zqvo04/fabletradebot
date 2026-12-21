@@ -7,20 +7,29 @@
   "loss_log": [],
   "cooldown": {
    "ONDO": {
-    "bars": 10,
+    "bars": 9,
     "exp": true
    }
   },
-  "positions": {},
-  "pendings": [
-   {
+  "positions": {
+   "SUI": {
     "sym": "SUI",
     "direction": -1,
     "conf": 0.7779626551559717,
-    "sl": 0.6146056909393299,
     "setup": "RCL_S",
     "regime": "TREND_DOWN",
-    "decided_ts": "2026-12-21 00:00:00+00:00",
+    "entry": 0.5781529,
+    "sl": 0.6146056909393299,
+    "sl0": 0.6146056909393299,
+    "tp1": 0.0,
+    "notional": 1268.825535937144,
+    "margin": 634.412767968572,
+    "risk_amt": 80.00000000000001,
+    "leverage": 2.0,
+    "liq_price": 0.861447821,
+    "opened_ts": "2026-12-21 01:00:00+00:00",
+    "risk_frac": 0.000634412767968572,
+    "init_stop_frac": 0.06305043343954508,
     "meta": {
      "c_base": 0.7175078578593425,
      "c_fit": 1.0,
@@ -31,12 +40,37 @@
      "atr_entry": 0.006633321961217058,
      "bias4h_entry": -1
     },
-    "hold_dec": 0.5793112037155606
+    "tranches": [
+     [
+      0.5781529,
+      1268.825535937144
+     ]
+    ],
+    "adds": 0,
+    "bars": 1,
+    "tp1_done": false,
+    "best_close": 0.5781529,
+    "realized": 0.0,
+    "bias_flip_streak": 1,
+    "fade_streak": 0,
+    "loss_fade_streak": 0,
+    "hold_conf": 0.5647677469936228,
+    "peak_r": 0.0,
+    "mae_r": -0.10004995244589224,
+    "bars_to_peak": 0,
+    "stall_count": 1,
+    "trail_tightened": false,
+    "be_level": 0.0
    }
-  ]
+  },
+  "pendings": []
  },
- "shadow_pages": {},
- "shadow_seats": {},
+ "shadow_pages": {
+  "SUI|2026-12-21 01:00:00+00:00": "43d8b798-76e3-8158-b020-e01c8f396e14"
+ },
+ "shadow_seats": {
+  "SUI|2026-12-21 01:00:00+00:00": "Live-Taken"
+ },
  "shadow_closed_keys": [
   "SUI|2026-08-01 19:00:00+00:00",
   "SOL|2026-08-01 18:00:00+00:00",
@@ -288,9 +322,9 @@
   "ONDO|2026-12-20 18:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2026-12-21 01:00:00+00:00",
- "last_bar": "2026-12-21 00:00:00+00:00",
- "equity": 24128.296476780568,
+ "anchor": "2026-12-21 02:00:00+00:00",
+ "last_bar": "2026-12-21 01:00:00+00:00",
+ "equity": 24118.64033712016,
  "carry": {
   "cash": 24128.296476780568,
   "peak": 28701.98386769757,
@@ -299,20 +333,29 @@
   "loss_log": [],
   "cooldown": {
    "ONDO": {
-    "bars": 10,
+    "bars": 9,
     "exp": true
    }
   },
-  "positions": {},
-  "pendings": [
-   {
+  "positions": {
+   "SUI": {
     "sym": "SUI",
     "direction": -1,
     "conf": 0.7779626551559717,
-    "sl": 0.6146056909393299,
     "setup": "RCL_S",
     "regime": "TREND_DOWN",
-    "decided_ts": "2026-12-21 00:00:00+00:00",
+    "entry": 0.5781529,
+    "sl": 0.6146056909393299,
+    "sl0": 0.6146056909393299,
+    "tp1": 0.0,
+    "notional": 1530.7299354200702,
+    "margin": 765.3649677100351,
+    "risk_amt": 96.51318590712228,
+    "leverage": 2.0,
+    "liq_price": 0.861447821,
+    "opened_ts": "2026-12-21 01:00:00+00:00",
+    "risk_frac": 0.000317206383984286,
+    "init_stop_frac": 0.06305043343954508,
     "meta": {
      "c_base": 0.7175078578593425,
      "c_fit": 1.0,
@@ -323,11 +366,34 @@
      "atr_entry": 0.006633321961217058,
      "bias4h_entry": -1
     },
-    "hold_dec": 0.5793112037155606
+    "tranches": [
+     [
+      0.5781529,
+      1530.7299354200702
+     ]
+    ],
+    "adds": 0,
+    "bars": 1,
+    "tp1_done": false,
+    "best_close": 0.5781529,
+    "realized": 0.0,
+    "bias_flip_streak": 1,
+    "fade_streak": 0,
+    "loss_fade_streak": 0,
+    "hold_conf": 0.5647677469936228,
+    "peak_r": 0.0,
+    "mae_r": -0.10004995244589224,
+    "bars_to_peak": 0,
+    "stall_count": 1,
+    "trail_tightened": false,
+    "be_level": 0.0
    }
-  ]
+  },
+  "pendings": []
  },
- "pages": {},
+ "pages": {
+  "SUI|2026-12-21 01:00:00+00:00": "43d8b798-76e3-815c-9f0f-cf97fda9b290"
+ },
  "closed_keys": [
   "DOGE|2026-07-22 13:00:00+00:00",
   "XRP|2026-07-26 13:00:00+00:00",
@@ -407,5 +473,5 @@
   "ONDO|2026-12-19 18:00:00+00:00",
   "ONDO|2026-12-20 18:00:00+00:00"
  ],
- "last_run": "2026-12-21 01:03:52.086127+00:00"
+ "last_run": "2026-12-21 02:03:48.047281+00:00"
 }
