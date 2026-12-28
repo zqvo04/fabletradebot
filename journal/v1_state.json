@@ -4,32 +4,36 @@
   "peak": 10000.0,
   "dd_frozen": false,
   "circuit_until": null,
-  "loss_log": [
-   [
-    "2026-12-27 04:00:00+00:00",
-    50.78598250976966
-   ]
-  ],
+  "loss_log": [],
   "cooldown": {
    "XRP": {
-    "bars": 6,
+    "bars": 5,
     "exp": true
    },
    "SOL": {
-    "bars": 6,
+    "bars": 5,
     "exp": true
    }
   },
-  "positions": {},
-  "pendings": [
-   {
+  "positions": {
+   "ETH": {
     "sym": "ETH",
     "direction": -1,
     "conf": 0.7717933490552127,
-    "sl": 1632.7940626274064,
     "setup": "RCL_S",
     "regime": "TREND_DOWN",
-    "decided_ts": "2026-12-28 06:00:00+00:00",
+    "entry": 1548.460246,
+    "sl": 1632.7940626274064,
+    "sl0": 1632.7940626274064,
+    "tp1": 0.0,
+    "notional": 2937.7733543662052,
+    "margin": 1468.8866771831026,
+    "risk_amt": 160.0,
+    "leverage": 2.0,
+    "liq_price": 2307.2057665400002,
+    "opened_ts": "2026-12-28 07:00:00+00:00",
+    "risk_frac": 0.0014688866771831028,
+    "init_stop_frac": 0.05446301695200662,
     "meta": {
      "c_base": 0.7062909376761443,
      "c_fit": 1.0,
@@ -40,12 +44,37 @@
      "atr_entry": 13.586018600837248,
      "bias4h_entry": -1
     },
-    "hold_dec": 0.5881523460416582
+    "tranches": [
+     [
+      1548.460246,
+      2937.7733543662052
+     ]
+    ],
+    "adds": 0,
+    "bars": 1,
+    "tp1_done": false,
+    "best_close": 1530.05,
+    "realized": 0.0,
+    "bias_flip_streak": 1,
+    "fade_streak": 0,
+    "loss_fade_streak": 0,
+    "hold_conf": 0.6465659444709444,
+    "peak_r": 0.2183020612162984,
+    "mae_r": 0.0,
+    "bars_to_peak": 1,
+    "stall_count": 0,
+    "trail_tightened": false,
+    "be_level": 0.0
    }
-  ]
+  },
+  "pendings": []
  },
- "shadow_pages": {},
- "shadow_seats": {},
+ "shadow_pages": {
+  "ETH|2026-12-28 07:00:00+00:00": "4448b798-76e3-81bd-8e0f-ccc21f4fbf9d"
+ },
+ "shadow_seats": {
+  "ETH|2026-12-28 07:00:00+00:00": "Live-Taken"
+ },
  "shadow_closed_keys": [
   "SUI|2026-08-01 19:00:00+00:00",
   "SOL|2026-08-01 18:00:00+00:00",
@@ -308,9 +337,9 @@
   "SOL|2026-12-28 00:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2026-12-28 07:00:00+00:00",
- "last_bar": "2026-12-28 06:00:00+00:00",
- "equity": 23983.448977816162,
+ "anchor": "2026-12-28 08:00:00+00:00",
+ "last_bar": "2026-12-28 07:00:00+00:00",
+ "equity": 24025.334068591626,
  "carry": {
   "cash": 23983.448977816162,
   "peak": 28701.98386769757,
@@ -318,34 +347,39 @@
   "circuit_until": null,
   "loss_log": [
    [
-    "2026-12-27 04:00:00+00:00",
-    60.99978771672042
-   ],
-   [
     "2026-12-28 03:00:00+00:00",
     5.130852478700504
    ]
   ],
   "cooldown": {
    "XRP": {
-    "bars": 6,
+    "bars": 5,
     "exp": true
    },
    "SOL": {
-    "bars": 8,
+    "bars": 7,
     "exp": true
    }
   },
-  "positions": {},
-  "pendings": [
-   {
+  "positions": {
+   "ETH": {
     "sym": "ETH",
     "direction": -1,
     "conf": 0.7717933490552127,
-    "sl": 1632.7940626274064,
     "setup": "RCL_S",
     "regime": "TREND_DOWN",
-    "decided_ts": "2026-12-28 06:00:00+00:00",
+    "entry": 1548.460246,
+    "sl": 1632.7940626274064,
+    "sl0": 1632.7940626274064,
+    "tp1": 0.0,
+    "notional": 3522.8968676414866,
+    "margin": 1761.4484338207433,
+    "risk_amt": 191.8675918225293,
+    "leverage": 2.0,
+    "liq_price": 2307.2057665400002,
+    "opened_ts": "2026-12-28 07:00:00+00:00",
+    "risk_frac": 0.0007344433385915514,
+    "init_stop_frac": 0.05446301695200662,
     "meta": {
      "c_base": 0.7062909376761443,
      "c_fit": 1.0,
@@ -356,11 +390,34 @@
      "atr_entry": 13.586018600837248,
      "bias4h_entry": -1
     },
-    "hold_dec": 0.5881523460416582
+    "tranches": [
+     [
+      1548.460246,
+      3522.8968676414866
+     ]
+    ],
+    "adds": 0,
+    "bars": 1,
+    "tp1_done": false,
+    "best_close": 1530.05,
+    "realized": 0.0,
+    "bias_flip_streak": 1,
+    "fade_streak": 0,
+    "loss_fade_streak": 0,
+    "hold_conf": 0.6465659444709444,
+    "peak_r": 0.2183020612162984,
+    "mae_r": 0.0,
+    "bars_to_peak": 1,
+    "stall_count": 0,
+    "trail_tightened": false,
+    "be_level": 0.0
    }
-  ]
+  },
+  "pendings": []
  },
- "pages": {},
+ "pages": {
+  "ETH|2026-12-28 07:00:00+00:00": "4448b798-76e3-8125-ae6a-ea13a0befa35"
+ },
  "closed_keys": [
   "DOGE|2026-07-22 13:00:00+00:00",
   "XRP|2026-07-26 13:00:00+00:00",
@@ -448,5 +505,5 @@
   "XRP|2026-12-28 00:00:00+00:00",
   "SOL|2026-12-28 02:00:00+00:00"
  ],
- "last_run": "2026-12-28 07:03:45.771186+00:00"
+ "last_run": "2026-12-28 08:03:47.396179+00:00"
 }
