@@ -51,18 +51,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 16,
+    "bars": 17,
     "tp1_done": false,
     "best_close": 0.1219,
     "realized": 1.1185950811501275,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8503532465823397,
+    "hold_conf": 0.8427152460936553,
     "peak_r": 0.9198248736498383,
     "mae_r": -0.020306845125546754,
     "bars_to_peak": 12,
-    "stall_count": 4,
+    "stall_count": 5,
     "trail_tightened": false,
     "be_level": 0.0
    },
@@ -101,18 +101,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 14,
+    "bars": 15,
     "tp1_done": false,
     "best_close": 0.5455,
     "realized": 0.32471680123621943,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8543192981812425,
+    "hold_conf": 0.8462248107655705,
     "peak_r": 0.657473938279866,
     "mae_r": -0.16388935598164733,
     "bars_to_peak": 13,
-    "stall_count": 1,
+    "stall_count": 2,
     "trail_tightened": false,
     "be_level": 0.0
    },
@@ -151,7 +151,7 @@
      ]
     ],
     "adds": 0,
-    "bars": 11,
+    "bars": 12,
     "tp1_done": false,
     "best_close": 0.04588,
     "realized": 0.7624282651619427,
@@ -162,7 +162,7 @@
     "peak_r": 0.4308838529943045,
     "mae_r": -0.15245656982496766,
     "bars_to_peak": 9,
-    "stall_count": 2,
+    "stall_count": 3,
     "trail_tightened": false,
     "be_level": 0.0
    }
@@ -444,9 +444,9 @@
   "SOL|2026-12-29 08:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2026-12-29 22:00:00+00:00",
- "last_bar": "2026-12-29 21:00:00+00:00",
- "equity": 24137.255975967404,
+ "anchor": "2026-12-29 23:00:00+00:00",
+ "last_bar": "2026-12-29 22:00:00+00:00",
+ "equity": 24113.697905811525,
  "carry": {
   "cash": 24014.171044873434,
   "peak": 28701.98386769757,
@@ -490,18 +490,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 16,
+    "bars": 17,
     "tp1_done": false,
     "best_close": 0.1219,
     "realized": 1.343106680434662,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8503532465823397,
+    "hold_conf": 0.8427152460936553,
     "peak_r": 0.9198248736498384,
     "mae_r": -0.020306845125546754,
     "bars_to_peak": 12,
-    "stall_count": 4,
+    "stall_count": 5,
     "trail_tightened": false,
     "be_level": 0.0
    }
@@ -599,5 +599,5 @@
   "SOL|2026-12-28 02:00:00+00:00",
   "ETH|2026-12-28 07:00:00+00:00"
  ],
- "last_run": "2026-12-29 22:03:59.551175+00:00"
+ "last_run": "2026-12-29 23:03:47.434894+00:00"
 }
