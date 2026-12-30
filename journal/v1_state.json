@@ -16,11 +16,11 @@
   ],
   "cooldown": {
    "ADA": {
-    "bars": 2,
+    "bars": 1,
     "exp": true
    },
    "DOGE": {
-    "bars": 5,
+    "bars": 4,
     "exp": true
    }
   },
@@ -60,7 +60,7 @@
      ]
     ],
     "adds": 0,
-    "bars": 37,
+    "bars": 38,
     "tp1_done": false,
     "best_close": 0.5334,
     "realized": 1.9855616485269474,
@@ -71,7 +71,7 @@
     "peak_r": 1.4103902913529205,
     "mae_r": -0.38167507794493116,
     "bars_to_peak": 37,
-    "stall_count": 0,
+    "stall_count": 1,
     "trail_tightened": false,
     "be_level": 0.5641015811663841
    },
@@ -110,7 +110,7 @@
      ]
     ],
     "adds": 0,
-    "bars": 3,
+    "bars": 4,
     "tp1_done": false,
     "best_close": 0.7401,
     "realized": 0.0,
@@ -119,9 +119,9 @@
     "loss_fade_streak": 0,
     "hold_conf": 0.9239872591305728,
     "peak_r": 0.22512849669237375,
-    "mae_r": -0.16409781155862097,
+    "mae_r": -0.3630357024424574,
     "bars_to_peak": 3,
-    "stall_count": 0,
+    "stall_count": 1,
     "trail_tightened": false,
     "be_level": 0.0
    }
@@ -403,9 +403,9 @@
   "DOGE|2026-12-29 11:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2026-12-30 21:00:00+00:00",
- "last_bar": "2026-12-30 20:00:00+00:00",
- "equity": 24157.204540608152,
+ "anchor": "2026-12-30 22:00:00+00:00",
+ "last_bar": "2026-12-30 21:00:00+00:00",
+ "equity": 24072.57022030433,
  "carry": {
   "cash": 23901.250240026013,
   "peak": 28701.98386769757,
@@ -419,7 +419,7 @@
   ],
   "cooldown": {
    "ADA": {
-    "bars": 2,
+    "bars": 1,
     "exp": true
    }
   },
@@ -459,7 +459,7 @@
      ]
     ],
     "adds": 0,
-    "bars": 5,
+    "bars": 6,
     "tp1_done": false,
     "best_close": 0.5334,
     "realized": 0.0,
@@ -470,7 +470,7 @@
     "peak_r": 1.3386030961338002,
     "mae_r": 0.0,
     "bars_to_peak": 5,
-    "stall_count": 0,
+    "stall_count": 1,
     "trail_tightened": false,
     "be_level": 0.5620616489851089
    }
@@ -569,5 +569,5 @@
   "ETH|2026-12-28 07:00:00+00:00",
   "ADA|2026-12-29 06:00:00+00:00"
  ],
- "last_run": "2026-12-30 21:03:47.264420+00:00"
+ "last_run": "2026-12-30 22:03:41.874774+00:00"
 }
