@@ -20,11 +20,11 @@
   ],
   "cooldown": {
    "ADA": {
-    "bars": 6,
+    "bars": 5,
     "exp": true
    },
    "SUI": {
-    "bars": 10,
+    "bars": 9,
     "exp": true
    }
   },
@@ -64,18 +64,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 28,
+    "bars": 29,
     "tp1_done": false,
     "best_close": 0.04592,
     "realized": 1.2124447799961122,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8538191275351972,
+    "hold_conf": 0.8442041217184065,
     "peak_r": 1.2290767046053648,
     "mae_r": 0.0,
     "bars_to_peak": 6,
-    "stall_count": 22,
+    "stall_count": 23,
     "trail_tightened": false,
     "be_level": 0.04801759225852557
    },
@@ -114,18 +114,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 28,
+    "bars": 29,
     "tp1_done": false,
     "best_close": 0.7345,
     "realized": 0.18800871892205412,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8396137110816958,
+    "hold_conf": 0.8201336859472806,
     "peak_r": 0.4854460946322682,
     "mae_r": -0.03920924217038503,
     "bars_to_peak": 2,
-    "stall_count": 26,
+    "stall_count": 27,
     "trail_tightened": false,
     "be_level": 0.0
    }
@@ -412,8 +412,8 @@
   "SUI|2026-12-31 15:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2027-01-01 19:00:00+00:00",
- "last_bar": "2027-01-01 18:00:00+00:00",
+ "anchor": "2027-01-01 20:00:00+00:00",
+ "last_bar": "2027-01-01 19:00:00+00:00",
  "equity": 23893.396420288507,
  "carry": {
   "cash": 23893.396420288507,
@@ -423,7 +423,7 @@
   "loss_log": [],
   "cooldown": {
    "XRP": {
-    "bars": 10,
+    "bars": 9,
     "exp": true
    }
   },
@@ -522,5 +522,5 @@
   "SUI|2026-12-30 16:00:00+00:00",
   "XRP|2026-12-31 10:00:00+00:00"
  ],
- "last_run": "2027-01-01 19:03:57.494342+00:00"
+ "last_run": "2027-01-01 20:03:43.296524+00:00"
 }
