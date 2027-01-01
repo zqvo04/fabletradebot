@@ -20,11 +20,11 @@
   ],
   "cooldown": {
    "ADA": {
-    "bars": 4,
+    "bars": 3,
     "exp": true
    },
    "SUI": {
-    "bars": 8,
+    "bars": 7,
     "exp": true
    }
   },
@@ -64,17 +64,17 @@
      ]
     ],
     "adds": 0,
-    "bars": 30,
+    "bars": 31,
     "tp1_done": false,
-    "best_close": 0.04581,
+    "best_close": 0.04444,
     "realized": 1.2124447799961122,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
     "hold_conf": 0.8645131696356082,
-    "peak_r": 1.3197513515647767,
+    "peak_r": 2.4490628636955663,
     "mae_r": 0.0,
-    "bars_to_peak": 30,
+    "bars_to_peak": 31,
     "stall_count": 0,
     "trail_tightened": false,
     "be_level": 0.04801759225852557
@@ -114,18 +114,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 30,
+    "bars": 31,
     "tp1_done": false,
     "best_close": 0.7345,
     "realized": 0.18800871892205412,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
-    "hold_conf": 0.8394382197728785,
+    "hold_conf": 0.8706705463438289,
     "peak_r": 0.4854460946322682,
     "mae_r": -0.03920924217038503,
     "bars_to_peak": 2,
-    "stall_count": 28,
+    "stall_count": 29,
     "trail_tightened": false,
     "be_level": 0.0
    }
@@ -412,8 +412,8 @@
   "SUI|2026-12-31 15:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2027-01-01 21:00:00+00:00",
- "last_bar": "2027-01-01 20:00:00+00:00",
+ "anchor": "2027-01-01 22:00:00+00:00",
+ "last_bar": "2027-01-01 21:00:00+00:00",
  "equity": 23893.396420288507,
  "carry": {
   "cash": 23893.396420288507,
@@ -423,12 +423,33 @@
   "loss_log": [],
   "cooldown": {
    "XRP": {
-    "bars": 8,
+    "bars": 7,
     "exp": true
    }
   },
   "positions": {},
-  "pendings": []
+  "pendings": [
+   {
+    "sym": "DOGE",
+    "direction": -1,
+    "conf": 0.7715372983870966,
+    "sl": 0.04562841601633223,
+    "setup": "BRK_S",
+    "regime": "TREND_DOWN",
+    "decided_ts": "2027-01-01 21:00:00+00:00",
+    "meta": {
+     "c_base": 0.7664314516129027,
+     "c_fit": 1.0,
+     "c_align": 1.0,
+     "c_fund": -0.1,
+     "c_base_pct": 1.0,
+     "hold_entry": 0.8645,
+     "atr_entry": 0.0004973600272203793,
+     "bias4h_entry": 1
+    },
+    "hold_dec": 0.8645131696356082
+   }
+  ]
  },
  "pages": {},
  "closed_keys": [
@@ -522,5 +543,5 @@
   "SUI|2026-12-30 16:00:00+00:00",
   "XRP|2026-12-31 10:00:00+00:00"
  ],
- "last_run": "2027-01-01 21:03:41.145462+00:00"
+ "last_run": "2027-01-01 22:03:37.143073+00:00"
 }
