@@ -20,11 +20,11 @@
   ],
   "cooldown": {
    "SOL": {
-    "bars": 9,
+    "bars": 8,
     "exp": true
    },
    "ETH": {
-    "bars": 9,
+    "bars": 8,
     "exp": true
    }
   },
@@ -64,7 +64,7 @@
      ]
     ],
     "adds": 0,
-    "bars": 38,
+    "bars": 39,
     "tp1_done": false,
     "best_close": 0.04347,
     "realized": 0.5371701926610148,
@@ -75,7 +75,7 @@
     "peak_r": 3.248648386883061,
     "mae_r": 0.0,
     "bars_to_peak": 34,
-    "stall_count": 4,
+    "stall_count": 5,
     "trail_tightened": false,
     "be_level": 0.04801759225852557
    },
@@ -114,7 +114,7 @@
      ]
     ],
     "adds": 0,
-    "bars": 38,
+    "bars": 39,
     "tp1_done": false,
     "best_close": 0.7179,
     "realized": 0.13466752384320912,
@@ -125,12 +125,53 @@
     "peak_r": 0.9859793469842275,
     "mae_r": -0.03920924217038503,
     "bars_to_peak": 34,
-    "stall_count": 4,
+    "stall_count": 5,
     "trail_tightened": false,
     "be_level": 0.0
    }
   },
-  "pendings": []
+  "pendings": [
+   {
+    "sym": "ADA",
+    "direction": -1,
+    "conf": 0.7007323040362654,
+    "sl": 0.12207098859425965,
+    "setup": "BRK_S",
+    "regime": "TREND_DOWN",
+    "decided_ts": "2027-01-02 05:00:00+00:00",
+    "meta": {
+     "c_base": 0.45587691642957356,
+     "c_fit": 1.0,
+     "c_align": 1.0,
+     "c_fund": 0.0,
+     "c_base_pct": 0.9083333333333333,
+     "hold_entry": 0.8236,
+     "atr_entry": 0.0016354942971298209,
+     "bias4h_entry": 1
+    },
+    "hold_dec": 0.8235881818499986
+   },
+   {
+    "sym": "SUI",
+    "direction": -1,
+    "conf": 0.5631796238349803,
+    "sl": 0.5354722466293036,
+    "setup": "BRK_S",
+    "regime": "TREND_DOWN",
+    "decided_ts": "2027-01-02 05:00:00+00:00",
+    "meta": {
+     "c_base": 0.38759931606360065,
+     "c_fit": 1.0,
+     "c_align": 1.0,
+     "c_fund": -0.1,
+     "c_base_pct": 0.8375,
+     "hold_entry": 0.8578,
+     "atr_entry": 0.006986123314651808,
+     "bias4h_entry": 1
+    },
+    "hold_dec": 0.8577832805882347
+   }
+  ]
  },
  "shadow_pages": {
   "DOGE|2026-12-31 15:00:00+00:00": "4478b798-76e3-811d-b5d3-dca0b40abb04",
@@ -414,9 +455,9 @@
   "ETH|2027-01-02 01:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2027-01-02 05:00:00+00:00",
- "last_bar": "2027-01-02 04:00:00+00:00",
- "equity": 23996.724394030105,
+ "anchor": "2027-01-02 06:00:00+00:00",
+ "last_bar": "2027-01-02 05:00:00+00:00",
+ "equity": 24001.43946691675,
  "carry": {
   "cash": 23893.396420288507,
   "peak": 28701.98386769757,
@@ -460,7 +501,7 @@
      ]
     ],
     "adds": 0,
-    "bars": 7,
+    "bars": 8,
     "tp1_done": false,
     "best_close": 0.04347,
     "realized": -0.753802510947501,
@@ -471,12 +512,53 @@
     "peak_r": 0.7747387635355565,
     "mae_r": 0.0,
     "bars_to_peak": 3,
-    "stall_count": 4,
+    "stall_count": 5,
     "trail_tightened": false,
     "be_level": 0.0
    }
   },
-  "pendings": []
+  "pendings": [
+   {
+    "sym": "ADA",
+    "direction": -1,
+    "conf": 0.7007323040362654,
+    "sl": 0.12207098859425965,
+    "setup": "BRK_S",
+    "regime": "TREND_DOWN",
+    "decided_ts": "2027-01-02 05:00:00+00:00",
+    "meta": {
+     "c_base": 0.45587691642957356,
+     "c_fit": 1.0,
+     "c_align": 1.0,
+     "c_fund": 0.0,
+     "c_base_pct": 0.9083333333333333,
+     "hold_entry": 0.8236,
+     "atr_entry": 0.0016354942971298209,
+     "bias4h_entry": 1
+    },
+    "hold_dec": 0.8235881818499986
+   },
+   {
+    "sym": "SUI",
+    "direction": -1,
+    "conf": 0.5631796238349803,
+    "sl": 0.5354722466293036,
+    "setup": "BRK_S",
+    "regime": "TREND_DOWN",
+    "decided_ts": "2027-01-02 05:00:00+00:00",
+    "meta": {
+     "c_base": 0.38759931606360065,
+     "c_fit": 1.0,
+     "c_align": 1.0,
+     "c_fund": -0.1,
+     "c_base_pct": 0.8375,
+     "hold_entry": 0.8578,
+     "atr_entry": 0.006986123314651808,
+     "bias4h_entry": 1
+    },
+    "hold_dec": 0.8577832805882347
+   }
+  ]
  },
  "pages": {
   "DOGE|2027-01-01 22:00:00+00:00": "4488b798-76e3-813d-b504-caea03e3642b"
@@ -572,5 +654,5 @@
   "SUI|2026-12-30 16:00:00+00:00",
   "XRP|2026-12-31 10:00:00+00:00"
  ],
- "last_run": "2027-01-02 05:03:41.717056+00:00"
+ "last_run": "2027-01-02 06:03:39.692161+00:00"
 }
