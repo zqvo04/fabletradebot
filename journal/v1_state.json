@@ -19,12 +19,8 @@
    ]
   ],
   "cooldown": {
-   "ADA": {
-    "bars": 1,
-    "exp": true
-   },
    "SUI": {
-    "bars": 5,
+    "bars": 4,
     "exp": true
    }
   },
@@ -64,18 +60,18 @@
      ]
     ],
     "adds": 0,
-    "bars": 33,
+    "bars": 34,
     "tp1_done": false,
-    "best_close": 0.04375,
-    "realized": 1.2124447799961122,
+    "best_close": 0.04347,
+    "realized": 0.5371701926610148,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
     "hold_conf": 0.9020364390262677,
-    "peak_r": 3.0178401946227567,
+    "peak_r": 3.248648386883061,
     "mae_r": 0.0,
-    "bars_to_peak": 32,
-    "stall_count": 1,
+    "bars_to_peak": 34,
+    "stall_count": 0,
     "trail_tightened": false,
     "be_level": 0.04801759225852557
    },
@@ -114,23 +110,64 @@
      ]
     ],
     "adds": 0,
-    "bars": 33,
+    "bars": 34,
     "tp1_done": false,
-    "best_close": 0.7293,
-    "realized": 0.18800871892205412,
+    "best_close": 0.7179,
+    "realized": 0.13466752384320912,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
     "hold_conf": 0.8932087197780461,
-    "peak_r": 0.6422396435618,
+    "peak_r": 0.9859793469842275,
     "mae_r": -0.03920924217038503,
-    "bars_to_peak": 33,
+    "bars_to_peak": 34,
     "stall_count": 0,
     "trail_tightened": false,
     "be_level": 0.0
    }
   },
-  "pendings": []
+  "pendings": [
+   {
+    "sym": "ETH",
+    "direction": -1,
+    "conf": 0.8255492715076289,
+    "sl": 1645.8282316619643,
+    "setup": "RCL_S",
+    "regime": "TREND_DOWN",
+    "decided_ts": "2027-01-02 00:00:00+00:00",
+    "meta": {
+     "c_base": 0.8040289784987191,
+     "c_fit": 1.0,
+     "c_align": 0.6666666666666666,
+     "c_fund": 0.0,
+     "c_base_pct": 0.9708333333333333,
+     "hold_entry": 0.6464,
+     "atr_entry": 16.588240023590366,
+     "bias4h_entry": -1
+    },
+    "hold_dec": 0.6463519869663119
+   },
+   {
+    "sym": "SOL",
+    "direction": -1,
+    "conf": 0.8333721509496785,
+    "sl": 61.91119343078761,
+    "setup": "RCL_S",
+    "regime": "TREND_DOWN",
+    "decided_ts": "2027-01-02 00:00:00+00:00",
+    "meta": {
+     "c_base": 0.8182523956660823,
+     "c_fit": 1.0,
+     "c_align": 0.6666666666666666,
+     "c_fund": 0.0,
+     "c_base_pct": 0.9833333333333333,
+     "hold_entry": 0.6605,
+     "atr_entry": 0.6961979106696262,
+     "bias4h_entry": -1
+    },
+    "hold_dec": 0.6605064005445243
+   }
+  ]
  },
  "shadow_pages": {
   "DOGE|2026-12-31 15:00:00+00:00": "4478b798-76e3-811d-b5d3-dca0b40abb04",
@@ -412,9 +449,9 @@
   "SUI|2026-12-31 15:00:00+00:00"
  ],
  "schema": 2,
- "anchor": "2027-01-02 00:00:00+00:00",
- "last_bar": "2027-01-01 23:00:00+00:00",
- "equity": 23962.90099537233,
+ "anchor": "2027-01-02 01:00:00+00:00",
+ "last_bar": "2027-01-02 00:00:00+00:00",
+ "equity": 24040.731740972114,
  "carry": {
   "cash": 23893.396420288507,
   "peak": 28701.98386769757,
@@ -423,7 +460,7 @@
   "loss_log": [],
   "cooldown": {
    "XRP": {
-    "bars": 5,
+    "bars": 4,
     "exp": true
    }
   },
@@ -463,23 +500,104 @@
      ]
     ],
     "adds": 0,
-    "bars": 2,
+    "bars": 3,
     "tp1_done": false,
-    "best_close": 0.04375,
-    "realized": 0.0,
+    "best_close": 0.04347,
+    "realized": -0.753802510947501,
     "bias_flip_streak": 0,
     "fade_streak": 0,
     "loss_fade_streak": 0,
     "hold_conf": 0.9020364390262677,
-    "peak_r": 0.5445112031255993,
+    "peak_r": 0.7747387635355565,
     "mae_r": 0.0,
-    "bars_to_peak": 1,
-    "stall_count": 1,
+    "bars_to_peak": 3,
+    "stall_count": 0,
     "trail_tightened": false,
     "be_level": 0.0
    }
   },
-  "pendings": []
+  "pendings": [
+   {
+    "sym": "ETH",
+    "direction": -1,
+    "conf": 0.8255492715076289,
+    "sl": 1645.8282316619643,
+    "setup": "RCL_S",
+    "regime": "TREND_DOWN",
+    "decided_ts": "2027-01-02 00:00:00+00:00",
+    "meta": {
+     "c_base": 0.8040289784987191,
+     "c_fit": 1.0,
+     "c_align": 0.6666666666666666,
+     "c_fund": 0.0,
+     "c_base_pct": 0.9708333333333333,
+     "hold_entry": 0.6464,
+     "atr_entry": 16.588240023590366,
+     "bias4h_entry": -1
+    },
+    "hold_dec": 0.6463519869663119
+   },
+   {
+    "sym": "SOL",
+    "direction": -1,
+    "conf": 0.8333721509496785,
+    "sl": 61.91119343078761,
+    "setup": "RCL_S",
+    "regime": "TREND_DOWN",
+    "decided_ts": "2027-01-02 00:00:00+00:00",
+    "meta": {
+     "c_base": 0.8182523956660823,
+     "c_fit": 1.0,
+     "c_align": 0.6666666666666666,
+     "c_fund": 0.0,
+     "c_base_pct": 0.9833333333333333,
+     "hold_entry": 0.6605,
+     "atr_entry": 0.6961979106696262,
+     "bias4h_entry": -1
+    },
+    "hold_dec": 0.6605064005445243
+   },
+   {
+    "sym": "ADA",
+    "direction": -1,
+    "conf": 0.9717948717948721,
+    "sl": 0.13280546025431428,
+    "setup": "RCL_S",
+    "regime": "TREND_DOWN",
+    "decided_ts": "2027-01-02 00:00:00+00:00",
+    "meta": {
+     "c_base": 0.9487179487179492,
+     "c_fit": 1.0,
+     "c_align": 1.0,
+     "c_fund": 0.0,
+     "c_base_pct": 0.9958333333333332,
+     "hold_entry": 0.8064,
+     "atr_entry": 0.001770841585646775,
+     "bias4h_entry": 1
+    },
+    "hold_dec": 0.8064381525920122
+   },
+   {
+    "sym": "SUI",
+    "direction": -1,
+    "conf": 0.7847811858130146,
+    "sl": 0.5761817915527713,
+    "setup": "RCL_S",
+    "regime": "TREND_DOWN",
+    "decided_ts": "2027-01-02 00:00:00+00:00",
+    "meta": {
+     "c_base": 0.7905112469327538,
+     "c_fit": 1.0,
+     "c_align": 1.0,
+     "c_fund": -0.1,
+     "c_base_pct": 0.9916666666666667,
+     "hold_entry": 0.8328,
+     "atr_entry": 0.007727300502781618,
+     "bias4h_entry": 1
+    },
+    "hold_dec": 0.8328144852590913
+   }
+  ]
  },
  "pages": {
   "DOGE|2027-01-01 22:00:00+00:00": "4488b798-76e3-813d-b504-caea03e3642b"
@@ -575,5 +693,5 @@
   "SUI|2026-12-30 16:00:00+00:00",
   "XRP|2026-12-31 10:00:00+00:00"
  ],
- "last_run": "2027-01-02 00:03:52.932819+00:00"
+ "last_run": "2027-01-02 01:03:42.852449+00:00"
 }
